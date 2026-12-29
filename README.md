@@ -31,5 +31,10 @@ Summer educational program, 2026
 
 ## Portfolio
 
-Selected coursework and independent learning projects in data analysis, finance and machine learning will be added here as they are prepared for publication.
+| Project | Methods & highlights |
+| --- | --- |
+| [Insurance Charges — Data Analysis and Modeling](https://github.com/AnnaNefedova/insurance-data-analysis) | EDA of 2,772 records; data-quality audit and duplicate sensitivity analysis; linear regression, logistic regression, model evaluation and confusion matrices. |
+| [Salary Prediction & Work Experience](https://github.com/AnnaNefedova/salary-analysis) | EDA, leakage-aware normalization, linear regression and manual gradient descent; held-out R² ≈ 0.97 on a small coursework dataset. |
+
+Each project includes documented methods, runnable notebooks, the supplied dataset and a discussion of limitations.
 
